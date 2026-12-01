@@ -1,0 +1,479 @@
+INFO:     127.0.0.1:55498 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61059 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61060 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61061 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61062 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61063 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57487 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61064 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57496 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57340 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53028 - "POST /auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53030 - "POST /auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53032 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53033 - "POST /auth/login HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62389 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62390 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51023 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51024 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51025 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51027 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49950 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59908 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60118 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59909 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52126 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50063 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54457 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54460 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54458 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54461 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60840 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62163 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62164 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53231 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53232 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49934 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54258 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54259 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54260 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54261 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54262 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53289 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54263 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56365 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64312 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56366 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53475 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50295 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63199 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62692 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63200 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51999 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52001 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52000 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59959 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49477 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52059 - "PUT /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50828 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60022 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'light', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 15, 34, 42, 867379, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'light', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:52759 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'cyber', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 15, 34, 44, 327031, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'cyber', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:56155 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 15, 34, 46, 626214, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'nebula', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:55572 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62969 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55573 - "GET /db-status HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 15, 35, 5, 211305, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'nebula', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:51761 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60952 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52815 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60953 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53590 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53591 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59403 - "POST /chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50862 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50864 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50863 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50409 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50408 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56658 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62007 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59431 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62425 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62424 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62626 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60040 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65239 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62193 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56024 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53934 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62686 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52044 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60265 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50589 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50590 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58578 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58579 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58580 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58582 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58584 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63272 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58583 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59427 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54511 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54512 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54513 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54517 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54516 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57119 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54518 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55569 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55570 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55571 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55572 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55573 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52411 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55574 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62377 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62378 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62379 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62381 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62380 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53171 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62382 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55496 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55499 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55502 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62041 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50243 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50244 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50245 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50247 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50249 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61559 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50248 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60550 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55228 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'nebula', 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'updated_at': datetime.datetime(2026, 8, 2, 16, 14, 49, 685345, tzinfo=datetime.timezone.utc), 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': True}
+INFO:     127.0.0.1:60554 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': True, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'nebula', 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 14, 52, 194346, tzinfo=datetime.timezone.utc), 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': True}
+INFO:     127.0.0.1:52286 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': False, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'nebula', 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 14, 54, 396283, tzinfo=datetime.timezone.utc), 'system_prompt_on': False, 'preferred_response_style': 'precise', 'prompt_injection': True}
+INFO:     127.0.0.1:50610 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54812 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53348 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54813 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:56678 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59699 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59700 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59701 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59702 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59703 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60947 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59704 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65476 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65477 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65478 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65479 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65480 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65481 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53649 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:56379 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56657 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56658 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56659 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56660 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64083 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55984 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64084 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58222 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:50797 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55874 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55875 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55876 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55877 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55878 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56179 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55879 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58257 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58258 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58259 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58262 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58263 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58264 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49328 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59208 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55445 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57227 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57228 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61778 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57229 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63469 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63470 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59968 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63471 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54075 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61446 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49511 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51034 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49512 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53959 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64472 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64473 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64474 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64479 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64481 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60211 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64482 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61751 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:63476 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57776 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57777 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57778 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57779 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57780 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52749 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57781 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:62061 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64506 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64507 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64508 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64509 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64510 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58820 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64511 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55957 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61432 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58384 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64172 - "PUT /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55127 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59233 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50366 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52632 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50367 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55274 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62187 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'light', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': False, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'light', 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 43, 59, 729312, tzinfo=datetime.timezone.utc), 'system_prompt_on': False, 'preferred_response_style': 'precise', 'prompt_injection': True}
+INFO:     127.0.0.1:51961 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'light', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': False, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 44, 2, 508088, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'theme': 'light', 'system_prompt_on': False, 'prompt_injection': True, 'preferred_response_style': 'precise'}
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'cyber', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': False, 'prompt_injection': True}
+INFO:     127.0.0.1:63472 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': False, 'system_prompt_on': False, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'cyber', 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 44, 4, 152332, tzinfo=datetime.timezone.utc), 'system_prompt_on': False, 'prompt_injection': True, 'preferred_response_style': 'precise'}
+INFO:     127.0.0.1:54323 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60217 - "GET /settings/me HTTP/1.1" 200 OK
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 44, 7, 272882, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': False, 'theme': 'nebula', 'system_prompt_on': False, 'prompt_injection': True, 'preferred_response_style': 'precise'}
+INFO:     127.0.0.1:61394 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62815 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60218 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63951 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56067 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52567 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65060 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52568 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:64408 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64379 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64380 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64381 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64384 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64385 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64386 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61099 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60315 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:65199 - "POST /chat HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:63719 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54156 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54157 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54158 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55283 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57468 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65170 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56433 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56365 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:52921 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58437 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'light', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 55, 48, 449900, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'light', 'system_prompt_on': True, 'prompt_injection': False, 'preferred_response_style': 'precise'}
+INFO:     127.0.0.1:53865 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52889 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51559 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65515 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60196 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52128 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'light', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+INFO:     127.0.0.1:58171 - "GET /settings/me HTTP/1.1" 200 OK
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 55, 55, 101825, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'light', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:49750 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58172 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59837 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57297 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61330 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'cyber', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'cyber', 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'updated_at': datetime.datetime(2026, 8, 2, 16, 56, 12, 59391, tzinfo=datetime.timezone.utc), 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:55861 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51681 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49595 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51682 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58520 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63128 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51533 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64808 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 58, 24, 347476, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'nebula', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:64162 - "PUT /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'updated_at': datetime.datetime(2026, 8, 2, 16, 58, 34, 589851, tzinfo=datetime.timezone.utc), 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'theme': 'nebula', 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': False}
+INFO:     127.0.0.1:59255 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52459 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52460 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55988 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63216 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63217 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54401 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49154 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55420 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64400 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55421 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63401 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63404 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63405 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49622 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49621 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57836 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49623 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57707 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57708 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57709 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57710 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57711 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57712 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60733 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:57200 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51242 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58643 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61880 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61881 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61882 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61883 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61884 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61885 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57704 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50915 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53275 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61510 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': False, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True}
+Settings after update: {'created_at': DatetimeWithNanoseconds(2026, 7, 12, 14, 30, 9, 921264, tzinfo=datetime.timezone.utc), 'id': 19, 'notification_enabled': False, 'theme': 'nebula', 'user_id': 34, 'detection_strictness': 80, 'detection_on': True, 'updated_at': datetime.datetime(2026, 8, 2, 17, 15, 0, 937016, tzinfo=datetime.timezone.utc), 'system_prompt_on': True, 'preferred_response_style': 'precise', 'prompt_injection': True}
+INFO:     127.0.0.1:51975 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49807 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57270 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55964 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60853 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54123 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60997 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61173 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61971 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True}
+Settings after update: {'user_id': 34, 'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True, 'created_at': datetime.datetime(2026, 8, 2, 17, 36, 46, 212874, tzinfo=datetime.timezone.utc), 'updated_at': datetime.datetime(2026, 8, 2, 17, 36, 57, 980888, tzinfo=datetime.timezone.utc), 'id': 'b61cc6b7839b4c74a2528e13a4b7450a'}
+INFO:     127.0.0.1:58925 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53362 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53363 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56631 - "GET /settings/me HTTP/1.1" 200 OK
+[Internet Learning] Gemini returned None, skipping RAG append.
+INFO:     127.0.0.1:54960 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49927 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59797 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56674 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False}
+Settings after update: {'user_id': 34, 'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': False, 'created_at': datetime.datetime(2026, 8, 2, 17, 36, 46, 212874, tzinfo=datetime.timezone.utc), 'updated_at': datetime.datetime(2026, 8, 2, 17, 38, 50, 780668, tzinfo=datetime.timezone.utc), 'id': 'b61cc6b7839b4c74a2528e13a4b7450a'}
+INFO:     127.0.0.1:64370 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57579 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57580 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61679 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64872 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60459 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60738 - "GET /settings/me HTTP/1.1" 200 OK
+--- DEBUG save_my_settings ---
+Payload received: {'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True}
+Settings after update: {'user_id': 34, 'theme': 'nebula', 'detection_strictness': 80, 'notification_enabled': True, 'preferred_response_style': 'precise', 'detection_on': True, 'system_prompt_on': True, 'prompt_injection': True, 'created_at': datetime.datetime(2026, 8, 2, 17, 36, 46, 212874, tzinfo=datetime.timezone.utc), 'updated_at': datetime.datetime(2026, 8, 2, 17, 40, 10, 456016, tzinfo=datetime.timezone.utc), 'id': 'b61cc6b7839b4c74a2528e13a4b7450a'}
+INFO:     127.0.0.1:62345 - "PUT /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51466 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51467 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54519 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51415 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51683 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57458 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60041 - "PUT /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63758 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51141 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65119 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65118 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59773 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57756 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60084 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60466 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61955 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50063 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64299 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61292 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52122 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52123 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52485 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52487 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52486 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61314 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52697 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52698 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52699 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52700 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52701 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52702 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65444 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61433 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62895 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62896 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62897 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62898 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62899 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62900 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64328 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57825 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57826 - "GET /db-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57827 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57828 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57830 - "GET /chat/history?limit=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57829 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50524 - "GET /settings/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63221 - "POST /chat HTTP/1.1" 200 OK
